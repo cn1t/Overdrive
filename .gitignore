@@ -1,0 +1,41 @@
+# Built programs (publish these under GitHub Releases instead)
+*.exe
+*.exe~
+Overdrive-Linux-x86_64*
+/release/
+
+# Downloaded build inputs, fetched again by the build scripts
+/Source/windows/deps*/
+/Source/windows/python.zip*
+/Source/windows/payload.zip
+/Source/linux/deps*/
+/Source/linux/python.tar.gz*
+/Source/linux/payload.tar.gz
+
+# Saved shows contain copyrighted lyrics and cover art. Keep them private.
+/Source/overdrive/profiles/
+
+# Personal music files
+*.lrc
+*.mp3
+*.flac
+*.wav
+*.m4a
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Local settings and system files
+.env
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "overdrive-lyrics"
+version = "3.13.0"
+description = "Local terminal lyric visualizer"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=11",
+  "certifi",
+  "winrt-Windows.Storage.Streams; sys_platform == 'win32'",
+  "winrt-Windows.Media.Control; sys_platform == 'win32'",
+  "winrt-Windows.Foundation; sys_platform == 'win32'",
+  "winrt-Windows.Foundation.Collections; sys_platform == 'win32'",
+  "winrt-Windows.Media; sys_platform == 'win32'",
+  "PyAudioWPatch; sys_platform == 'win32'"
+]
+
+[project.scripts]
+overdrive = "overdrive.app:run"
+
+[tool.setuptools]
+packages = ["overdrive"]
+
+[tool.setuptools.package-data]
+overdrive = ["profiles/*.txt","profiles/*.npz"]
