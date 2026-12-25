@@ -11,6 +11,7 @@
 - **Reacts to the sound.** Bass, beats, tempo and loudness drive the motion.
 - **Fits the song.** Genre and mood choose the scene, and the album cover sets the colors and appears as an ASCII portrait.
 - **11 scenes**, 6 palettes and extra effects, automatic or picked by hand.
+- **Custom resolution** Resolution of ASCII matches the size of the window
 - **No account or API key**, and no Python needed for the ready-made programs.
 
 ## Install
