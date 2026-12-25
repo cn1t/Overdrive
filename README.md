@@ -110,6 +110,8 @@ Needs Python 3.12 and [Go](https://go.dev/dl/). Run from `Source`. The first bui
 | `python linux/make_linux.py` | `Overdrive-Linux-x86_64` |
 | `python build_web.py` | `release/Overdrive.html`, a browser version for local audio files |
 
+Every push to `main` is tested, built and published as a new release by [GitHub Actions](.github/workflows/release.yml). The version comes from `Source/pyproject.toml`, with the run number as its last part. Add `[skip ci]` to a commit message to skip it.
+
 [docs/DETAILS.md](docs/DETAILS.md) explains the scenes, music analysis, lyric matching and browser version.
 
 ## Disclaimer
